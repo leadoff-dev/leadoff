@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Question or idea
-    url: https://github.com/leadoff-rs/leadoff/discussions
+    url: https://github.com/leadoff-dev/leadoff/discussions
     about: Ask questions and discuss ideas in Discussions.
   - name: Security vulnerability
-    url: https://github.com/leadoff-rs/leadoff/security/advisories/new
+    url: https://github.com/leadoff-dev/leadoff/security/advisories/new
     about: Report security problems privately. Please do not open a public issue.
