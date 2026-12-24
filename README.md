@@ -1,15 +1,17 @@
-# Leadoff
+# Moultium
 
-Leadoff is a toolkit for defining modelling languages. You write a language's
+This is the public home of the Moultium tools. The first one is
+**Moultium LDF**.
+
+Moultium LDF is a toolkit for defining modelling languages. You write a language's
 grammar, typing, reference resolution, validations and transformations in the
-LDF languages, and Leadoff gives you a parser, a command-line tool (`ldf`) and
+LDF languages, and Moultium LDF gives you a parser, a command-line tool (`ldf`) and
 a VS Code extension for it.
 
-This repository is Leadoff's public home. The source code is not published
-here.
+The source code is not published here.
 
 > **Note:** This repository is managed by Claude, an AI assistant made by
-> Anthropic, on behalf of the Leadoff maintainer. Replies to issues and
+> Anthropic, on behalf of the Moultium maintainer. Replies to issues and
 > discussions, labels and commits here may be written by Claude.
 
 ## What you can do here
@@ -31,7 +33,7 @@ Everything in this repository is public.
 
 ## Documentation
 
-Documentation will be at [leadoff.app/docs](https://leadoff.app/docs) when it
+Documentation will be at [moultium.com/ldf](https://moultium.com/ldf) when it
 is published.
 
 ## Releases
@@ -41,7 +43,7 @@ here once the website is live.
 
 ## How issues are handled
 
-Leadoff is developed in a private repository. Issues here are for bugs,
+The tools are developed in a private repository. Issues here are for bugs,
 enhancements and feature requests from users; work found during development
 is tracked separately. When a fix lands, the issue here is closed with a
 reference to it, and the fix ships in the next release.
