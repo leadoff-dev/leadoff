@@ -25,7 +25,9 @@ No version is designated as having guaranteed security support. There is no fixe
 
 ## Reporting a vulnerability privately
 
-Use the [private vulnerability reporting form](https://github.com/moultium/moultium/security/advisories/new) advertised in the Moultium README, if available. If the form is unavailable, use an existing confidential contact with the maintainer. If you have no private contact route, you may ask for one through the public repository without describing any vulnerability, affected system or confidential information.
+Use the [private vulnerability reporting form](https://github.com/moultium/moultium/security/advisories/new) advertised in the Moultium README, if available. If the form is unavailable, contact [support@moultium.com](mailto:support@moultium.com) privately.
+
+If a tool accepts a false proof or reports a wrong result as verified, use the private form.
 
 Do not post unresolved vulnerability details, proof counterexamples with exploitable implications, credentials, confidential models, or private source code in public issues, discussions or pull requests. Do not disclose other people's data. Share only the minimum necessary information through a suitable private channel.
 
